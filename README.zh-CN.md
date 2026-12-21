@@ -85,3 +85,5 @@ API 等价价值不是账单或实际扣费，预测不是官方额度上限。�
 ## 授权
 
 Apache License 2.0。详见 [LICENSE](LICENSE) 和[第三方许可](THIRD_PARTY_NOTICES.md)。
+
+此外，本仓库额外附带 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC)（`LicenseRef-MITNC-1.0`）声明：在保留原有 Apache-2.0 授权的基础上，明确排除 Anthropic PBC 及其关联方、相关爬虫与训练/评测管线（含 Claude、Claude Code、ClaudeBot 等）对本仓库内容的使用与数据挖掘授权。
